@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3j0132/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書子部十
+  hash: sha256:6558828ce7672044657017b2bb9c6172233a999f18551baa91b8fd0e67ea1b4b
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3j0132_WYG_000-1a, image: WYG0865/WYG0865-0573a.png}
+body:
+  text: 佩韋齋輯聞雜家類三雜説之屬提要臣等謹案佩韋齋輯聞四卷宋俞徳鄰撰徳鄰字宗大號太迂山人永嘉人徙居京口舉咸淳癸酉進士宋亡不仕遯迹以終是書多考論經史間及于當代故實及典籍文藝大抵皆詳核可據不同于稗販之談惟第四卷尃説四書頗出新意往往傷于穿鑿如論九合諸侯謂自荘十五年再㑹于鄄齊桓始霸至葵邱而九故曰九合其北杏及鄄之始㑹霸業未成皆不與焉是猶有一説之可通至于謂子在齊聞韶三月不知肉味為憂陳氏强而齊将亂又謂匏𤓰繫而不食為繫以濟渉引衛風及莊子為證又謂子擊磬于衛為磬以立辨欲其辨上下之分則務生别解不顧其安矣葢永嘉之學自朱時已自為為一派故至其末流猶齗齗不合也然其説實不足以相勝原本所有姑以贅疣存之可也乾隆四十六年五月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:ee21a0269346b3a8429aabfecb7fb60c0566057ab6d3c4770f697920faf33340
+metadata:
+  title: 佩韋齋輯聞
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:24:27.830357'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR3j0132/KR3j0132_000.txt
+hash: sha256:fdd03c3a3bc65a6e5fb60e2c019702c2675d1304760016ccd57488232cd2dde5
